@@ -1,6 +1,50 @@
 # Excel-Works
 Excel Portfolio
 
+# Advanced Filtering in Microsoft Excel
+
+## Project Overview
+
+This project demonstrates the use of **Advanced Filter in Microsoft Excel** to extract specific records from a dataset based on multiple criteria.
+
+The workbook contains sample transaction records with information about dates, staff members, item names, and companies. Advanced Filtering is used to retrieve records that match specified conditions.
+
+## Dataset Description
+
+The dataset includes the following columns:
+
+- **Date:** Transaction date.
+- **Staff Name:** Employee identifier.
+- **Item Name:** Product purchased or recorded.
+- **Company:** Product brand or company.
+
+## Key Features
+
+- **Multi-Criteria Filtering:** Extracts records based on multiple conditions simultaneously.
+- **Criteria-Based Extraction:** Filters records using item names, company names, and other specified fields.
+- **Unique Value Identification:** Displays unique item names and company names.
+- **Filtered Results:** Extracts matching records into a separate output range without modifying the original dataset.
+
+## Excel Techniques Used
+
+- Advanced Filter
+- Criteria Range Setup
+- AND/OR Filtering Conditions
+- Extracting Filtered Records
+- Identifying Unique Records
+- Data Management and Organization
+
+## Tools
+
+- Microsoft Excel
+- Advanced Filter
+- Excel Data Tools
+
+## Project Objective
+
+To develop practical Excel data-management skills by applying advanced filtering techniques to organize, search, and extract relevant information from structured datasets.
+
+
 # Coffee Orders – Sales Analysis Dashboard
 
 ## Project Overview
