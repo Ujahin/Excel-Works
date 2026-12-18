@@ -1,7 +1,7 @@
 # Excel-Works
 Excel Portfolio
 
-# Advanced Filtering in Microsoft Excel
+# Work 1: Advanced Filtering in Microsoft Excel
 
 ## Project Overview
 
@@ -45,7 +45,7 @@ The dataset includes the following columns:
 To develop practical Excel data-management skills by applying advanced filtering techniques to organize, search, and extract relevant information from structured datasets.
 
 
-# Coffee Orders – Sales Analysis Dashboard
+# Work 2: Coffee Orders – Sales Analysis Dashboard
 
 ## Project Overview
 
@@ -96,7 +96,7 @@ The dashboard includes three main visualizations:
 To transform raw coffee sales data into meaningful business insights through data analysis and interactive visualization, supporting better understanding of sales performance and customer behavior.
 
 
-# Bike Purchase Analysis Dashboard
+# Work 3: Bike Purchase Analysis Dashboard
 
 ## Project Overview
 
