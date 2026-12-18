@@ -94,3 +94,60 @@ The dashboard includes three main visualizations:
 ## Project Objective
 
 To transform raw coffee sales data into meaningful business insights through data analysis and interactive visualization, supporting better understanding of sales performance and customer behavior.
+
+Bike Purchase Analysis Dashboard
+Project Overview
+This project is an interactive Microsoft Excel dashboard designed to explore customer bike purchasing behavior. It uses PivotTables, PivotCharts, and slicers to analyze how income, gender, commute distance, and age group relate to bike purchase decisions.
+
+The dashboard converts customer demographic and lifestyle data into visual summaries that support exploratory analysis and customer segmentation.
+Dataset
+The workbook contains 1,000 customer records and 14 variables, including the following:
+Feature	Description
+ID	Unique customer identifier
+Marital Status	Customer's marital status
+Gender	Customer's gender
+Income	Reported customer income
+Children	Number of children
+Education	Education level
+Occupation	Occupational category
+Home Owner	Homeownership status
+Cars	Number of cars owned
+Commute Distance	Customer's commute distance
+Region	Geographical region
+Age	Customer's age
+Age Group	Age category recorded in the dataset
+Purchased Bike	Whether the customer purchased a bike (Yes/No)
+Project Objectives
+- Compare average income between bike buyers and non-buyers by gender.
+- Examine bike purchase patterns across commute distances.
+- Analyze purchase counts across age groups.
+- Explore customer segments interactively using demographic filters.
+Dashboard Features
+The dashboard includes three visualizations:
+Visualization	Purpose
+Average Income by Gender and Purchase Status	Compares average income for customers who purchased a bike and those who did not.
+Bike Purchases by Commute Distance	Compares customer counts by purchase status across commute distance categories.
+Bike Purchases by Age Group	Compares customer counts by purchase status across recorded age categories.
+Three connected slicers allow users to filter all three analyses by:
+- Marital Status
+- Region
+- Education
+Key Findings
+The following observations are based on the full dataset, before applying dashboard filters:
+- 481 customers purchased a bike, representing 48.1% of the dataset.
+- Bike buyers had an average reported income of approximately 57,963, compared with 54,875 for non-buyers.
+- Customers commuting 0–1 miles accounted for 200 purchases, the highest purchase count among commute distance categories.
+- Customers labeled as middle-aged accounted for 329 purchases, the largest purchase count among the recorded age groups.
+These are descriptive observations and do not establish causation. Age-group labels should be validated against the numeric age field before using them for further segmentation.
+Tools and Techniques
+- Microsoft Excel
+- Excel Tables
+- PivotTables
+- PivotCharts (column and line charts)
+- Slicers and interactive filtering
+- Descriptive analysis and data visualization
+Workbook Structure
+Worksheet	Description
+bike_buyers	Customer dataset stored as an Excel Table.
+pivot table	Three PivotTables and their supporting charts.
+Dashboard	Interactive visual dashboard with three charts and connected slicers.
